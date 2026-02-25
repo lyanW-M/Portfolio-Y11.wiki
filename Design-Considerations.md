@@ -19,7 +19,7 @@ This is targeted towards University because my skills aren't that amazing for em
     - Actual proper links leading to projects
 
 ## Implications
-To show universities my skills and my want to learn more
+
 
 ### Aesthetics
 >Aesthetics is about looks that are simple and professional
