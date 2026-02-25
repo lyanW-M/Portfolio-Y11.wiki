@@ -9,31 +9,30 @@ This is targeted towards University because my skills aren't that amazing for em
 
 - Navigation Bar
     - Link to Homepage
-    - Spec2
-    - Spec3
-- Req2
-    - Spec1
-    - Spec2
-    - Spec3
-- Req3
-    - Spec1
-    - Spec2
-    - Spec3
+    - Link to Projects
+    - Clean and simple design
+- Working Controls
+    - Buttons
+    - Typing
+    - Scrolling
+- Working Links
+    - Actual proper links leading to projects
 
 ## Implications
+To show universities my skills and my want to learn more
 
 ### Aesthetics
->Aesthetics is about...
+>Aesthetics is about looks that are simple and professional
 
->I will address this by...
+>I will address this by using simple colors and sleek modern design
 
 ### Functionality
->Functionality is about...
+>Functionality is about how it works well and does it's job
 
->I will address this by...
+>I will address this by making sure the code is clean and that everything works
 
 ### Usability
->Usability is about...
+>Usability is about it being usable such as clear controls and clear names of websites
 
->I will address this by...
+>I will address this by making everything visible and clear
 
